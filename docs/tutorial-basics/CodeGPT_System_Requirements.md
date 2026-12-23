@@ -70,7 +70,7 @@ To ensure CodeGPT functions correctly, the following software and hardware requi
 ### Other domains:
 - api.github.com
 - github.com
-- https://plugins.jetbrains.com/plugin/24372-codegpt-chat--ai-agents (to install from Jetbrains)
+- https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents (to install from Jetbrains)
 
 
 These requirements ensure that CodeGPT operates optimally on your system.

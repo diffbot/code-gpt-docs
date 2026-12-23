@@ -171,7 +171,7 @@ const config = {
               },
               {
                 label: 'JetBrains',
-                href: 'https://plugins.jetbrains.com/plugin/24372-codegpt-chat--ai-agents',
+                href: 'https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents',
               },
               {
                 label: 'CodeGPT on Open VSX',

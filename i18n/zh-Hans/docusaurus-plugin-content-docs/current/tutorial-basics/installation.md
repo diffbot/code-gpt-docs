@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # 安装
 
-CodeGPT 可在 [VSCode](https://code.visualstudio.com/)、[Cursor](https://cursor.sh/) 和 [Jetbrains](https://plugins.jetbrains.com/plugin/24372-codegpt-chat--ai-agents/) 上使用。本教程将指导您完成安装过程，无论您喜欢哪种文本编辑器。
+CodeGPT 可在 [VSCode](https://code.visualstudio.com/)、[Cursor](https://cursor.sh/) 和 [Jetbrains](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents/) 上使用。本教程将指导您完成安装过程，无论您喜欢哪种文本编辑器。
 
 ## Visual Studio Code
 首先，下载并安装 Visual Studio Code：[下载](https://code.visualstudio.com/download)
@@ -50,7 +50,7 @@ CodeGPT 可在所有这些 Jetbrains IDE 中使用：
 
 ### 直接从 JetBrains Marketplace
 您可以点击此链接直接进入 CodeGPT 的 JetBrains Marketplace 页面：
-- [从 Marketplace 下载](https://plugins.jetbrains.com/plugin/24372-codegpt-chat--ai-agents)
+- [从 Marketplace 下载](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)
 
 ___
 :::caution
