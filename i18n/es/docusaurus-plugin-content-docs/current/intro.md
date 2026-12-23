@@ -12,7 +12,7 @@ sidebar_position: 1
 
 CodeGPT es una herramienta de vanguardia que aprovecha el poder de la IA para revolucionar tu experiencia de codificación. Ya seas un desarrollador experimentado o estés comenzando, CodeGPT está diseñado para mejorar tu productividad, optimizar tu flujo de trabajo y proporcionar información valiosa.
 
-Disponible como una extensión tanto para [Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=DanielSanMedium.dscodegpt&ssr=false#overview) como para [IDE de JetBrains](https://plugins.jetbrains.com/plugin/24372-codegpt-chat--ai-agents), CodeGPT se integra sin problemas en tu entorno de desarrollo, ofreciendo una variedad de características para potenciar tu viaje de codificación.
+Disponible como una extensión tanto para [Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=DanielSanMedium.dscodegpt&ssr=false#overview) como para [IDE de JetBrains](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents), CodeGPT se integra sin problemas en tu entorno de desarrollo, ofreciendo una variedad de características para potenciar tu viaje de codificación.
 
 ## 📝 Lo que Aprenderás
 

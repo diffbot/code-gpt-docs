@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Installation
 
-CodeGPT is accessible on both [VSCode](https://code.visualstudio.com/), [Cursor](https://cursor.sh/) and [Jetbrains](https://plugins.jetbrains.com/plugin/24372-codegpt-chat--ai-agents/). This tutorial will guide you through the installation process regardless of your preferred text editor.
+CodeGPT is accessible on both [VSCode](https://code.visualstudio.com/), [Cursor](https://cursor.sh/) and [Jetbrains](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents/). This tutorial will guide you through the installation process regardless of your preferred text editor.
 
 # VSCode
 First, download and install Visual Studio Code: [Download](https://code.visualstudio.com/download)
@@ -67,7 +67,7 @@ You could go to the Plugins tab in JetBrains and search for CodeGPT.
 
 ### JetBrains Marketplace directly
 You can either click on this link to go directly to CodeGPT's JetBrains Marketplace page:
-- [Download from Marketplace](https://plugins.jetbrains.com/plugin/24372-codegpt-chat--ai-agents)
+- [Download from Marketplace](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)
 
 
 :::caution

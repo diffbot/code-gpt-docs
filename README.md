@@ -9,7 +9,7 @@
 [Download from VSCode Marketplace](https://marketplace.visualstudio.com/items?itemName=DanielSanMedium.dscodegpt)
 
 ## Jetbrains Plugin
-[Download from Jetbrains Marketplace](https://plugins.jetbrains.com/plugin/24372-codegpt-chat--ai-agents)
+[Download from Jetbrains Marketplace](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)
 
 ## Visual Studio Enterprise
 [Download from Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=DanielSanMedium.CodeGPT)
